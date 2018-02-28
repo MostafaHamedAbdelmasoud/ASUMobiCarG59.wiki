@@ -1,0 +1,10 @@
+MobiCar is a next generation of children toys. It allows complete mobile control over cars using
+bluetooth signal. MobiCar is equipped with mini computer, sensors and actuators in additional to
+reliable mechanical system and attractive frame. This combination offers hundreds of applications to
+children. They can play, study, program and
+innovate. Children can make basic movements
+using their mobile. They can write a program their
+car to follow a line drawn on the floor. MobiCar
+can follow light source, avoid obstacles, recognise
+objects, obey voice commands, dance with music,
+move in fixed or custom shapes and more.
